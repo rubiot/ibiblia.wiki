@@ -16,7 +16,7 @@ A janela principal é composta dos seguintes elementos:
 
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/new-project.png)
 
-Vá ao menu **Projeto->Novo...**, ou clique no botão Novo, ou utilize o atalho Ctrl+N. Será aberta a janela abaixo, onde vários parâmetros deverão ser informados.
+Vá ao menu **Projeto->Novo...**, ou clique no botão ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Document-Blank-icon2.png)_Novo_, ou utilize o atalho Ctrl+N. Será aberta a janela abaixo, onde vários parâmetros deverão ser informados.
 
 Informe um nome para o projeto na caixa **Nome**. Depois, é preciso escolher quais textos bíblicos serão utilizados no projeto. Dois textos são obrigatórios – _o texto no idioma original_, que deverá conter as informações de números de Strong e morfologia e _o texto no idioma destino_, a ser associado ao primeiro. É possível adicionar mais dois textos (opcionais), apenas para referência, e que também podem conter informações de Strong e morfologia.
 
@@ -42,7 +42,7 @@ Uma vez selecionadas as palavras do primeiro texto, pressione a tecla Shift e se
 
 As palavras ainda sem associação são apresentadas em cor cinza. Depois de associadas, são mostradas em preto. Ao clicar numa palavra que tem associação, todas as demais palavras associadas são destacadas. Palavras adicionadas pelo tradutor (itálicos no theWord) são apresentadas entre colchetes.
 
-Use o botão Salvar ou o atalho Ctrl+S para salvar as alterações. Antes de salvar, é possível reverter todas as associações do versículo atual com o botão Recarregar ou com o atalho F5. Para descartar todas as alterações feitas desde o último salvamento, feche o projeto sem salvá-lo. O botão Limpar limpa todas as associações do versículo.
+Use o botão ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Edit-Document-icon.png)_Salvar_ ou o atalho Ctrl+S para salvar as alterações. Antes de salvar, é possível reverter todas as associações do versículo atual com o botão ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/File-Open-icon.png)_Recarregar_ ou com o atalho F5. Para descartar todas as alterações feitas desde o último salvamento, feche o projeto sem salvá-lo. O botão ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Eraser-icon.png)_Limpar_ limpa todas as associações do versículo.
 
 No campo texto do canto inferior esquerdo da janela podem ser inseridos comentários para o versículo, que aparecerão como notas no theWord. O propósito do grupo de seleção do canto inferior direito é uma indicar o andamento da associação do versículo atual. Os valores atribuídos aqui refletirão na árvore de navegação, com uma cor diferente para cada situação (ver a seção navegação para mais detalhes sobre isto).
 
@@ -87,13 +87,13 @@ A árvore de navegação também oferece uma visão geral do andamento do trabal
 * **Vermelho**: Rever associação;
 * **Verde**: Associado.
 
-Para navegar de versículo em versículo, pode-se utilizar os botões Anterior/Próximo da barra de ferramentas ou os atalhos PgUp e PgDn.
+Para navegar de versículo em versículo, pode-se utilizar os botões ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Actions-arrow-left-icon.png)![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Actions-arrow-right-icon.png)_Anterior/Próximo_ da barra de ferramentas ou os atalhos PgUp e PgDn.
 
 ## Sugeridor de associações
 
 O iBiblia pode sugerir associações para as palavras de um versículo com base nas associações feitas anteriormente. Isso acelera o processo de associação, mas o processo não é 100% confiável. É enfaticamente recomendável validar todas as associações sugeridas, principalmente no caso de artigos e pronomes.
 
-Para fazer a associação automática de um versículo, use o botão Sugerir ou o atalho F3. Marque a opção **“Sugerir associações automaticamente”** do menu Opções para que o iBiblia sugira a associação automaticamente a cada novo versículo.
+Para fazer a associação automática de um versículo, use o botão ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Document-Help-icon.png)_Sugerir_ ou o atalho F3. Marque a opção **“Sugerir associações automaticamente”** do menu Opções para que o iBiblia sugira a associação automaticamente a cada novo versículo.
 
 ## Exportando módulos para o theWord
 
