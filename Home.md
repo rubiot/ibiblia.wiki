@@ -2,6 +2,8 @@
 
 ## A janela principal
 
+![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/main_window.png)
+
 A janela principal é composta dos seguintes elementos:
 
 1. **Barra de ferramentas**: botões com comandos de navegação e edição do projeto;
@@ -11,6 +13,8 @@ A janela principal é composta dos seguintes elementos:
 1. **Situação**: sinaliza o andamento da associação do versículo atual.
 
 ## Criando um novo projeto de associação
+
+![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/new-project.png)
 
 Vá ao menu **Projeto->Novo...**, ou clique no botão Novo, ou utilize o atalho Ctrl+N. Será aberta a janela abaixo, onde vários parâmetros deverão ser informados.
 
@@ -28,6 +32,8 @@ Ainda não há suporte para _verse rules_, portanto, regras de formatação que 
 
 ## Associando textos
 
+![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/associating.png)
+
 A associação dos textos é feita usando-se o mouse/rato e teclado, selecionando-se as palavras equivalentes em ambos os textos (origem e destino).
 
 Para selecionar uma palavra clique sobre ela com o botão esquerdo do mouse/rato. Para selecionar várias palavras, selecione a primeira e mantenha a tecla Ctrl pressionada ao clicar nas demais. Para remover uma palavra da seleção, ainda com o Ctrl pressionado, clique nela novamente.
@@ -41,6 +47,8 @@ Use o botão Salvar ou o atalho Ctrl+S para salvar as alterações. Antes de sal
 No campo texto do canto inferior esquerdo da janela podem ser inseridos comentários para o versículo, que aparecerão como notas no theWord. O propósito do grupo de seleção do canto inferior direito é uma indicar o andamento da associação do versículo atual. Os valores atribuídos aqui refletirão na árvore de navegação, com uma cor diferente para cada situação (ver a seção navegação para mais detalhes sobre isto).
 
 ## Configurando dicionários e fontes
+
+![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/properties.png)
 
 É recomendável configurar ao menos um dicionário de Strong e um de morfologia, para possibilitar a consulta do significado e morfologia das palavras do texto original.
 
@@ -57,11 +65,17 @@ Para modificar o tamanho do texto na janela de definição, ative-a com um cliqu
 
 É possível modificar os textos que foram importados na criação do projeto durante a associação. As modificações não afetam os módulos originais do theWord utilizados na importação. Para editar o texto de um versículo, dê um clique duplo em uma área livre do versículo; o texto será apresentado no formato original do theWord. Para detalhes sobre o formato de módulos do theWord, consultar o manual de criação de módulos de Bíblia, disponível no sítio oficial. Uma vez concluída a edição pressione a tecla Esc. Será apresentado um diálogo pedindo confirmação da alteração.
 Modificar o texto base do versículo usando este método fará com que toda associação do versículo editado seja perdida.
- 
+
+![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/verse-editing.png)
+
 Outra opção é editar somente uma palavra. A vantagem deste método é que as associações já feitas ao versículo não serão perdidas. Para fazê-lo, dê um duplo-clique na palavra, edite-a e pressione Enter para manter as alterações, e Esc para descartá-las.
- 
+
+![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/word-editing.png)
+
 Em ambos os métodos, é possível quebrar uma palavra em partes distintas, possibilitando a associação de somente parte dela, ou associar cada parte a uma palavra distinta do outro idioma. Insira uma barra vertical (caractere “|”) no ponto em que deseja que a palavra seja quebrada.
- 
+
+![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/partial-word-association.png)
+
 ## Navegação
 
 O principal método de navegação é a árvore de navegação, onde todos os livros, capítulos e versículos estão prontamente acessíveis pelo mouse/rato.
@@ -86,10 +100,13 @@ Para fazer a associação automática de um versículo, use o botão Sugerir ou 
 Uma vez que dois textos estejam associados, o iBiblia é capaz de gerar vários tipos de módulos do theWord, por meio do menu **Projeto->Exportar**:
 
 * **Idioma destino com dados gramaticais**: módulo com o texto do idioma destino enriquecido com as informações de números de Strong e morfologia emprestadas do idioma origem. É possível configurar o theWord para ocultar estas informações, mostrando-as apenas quando as palavras são apontadas com o mouse/rato (ver manual do theWord).
+![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/export-module-strongs.png)
  
 * **Texto interlinear**: módulo do texto do idioma origem, acrescido da tradução de cada vocábulo. Todas as informações de Strong e morfologia são preservadas.
+![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/export-module-interlinear.png)
  
 * **Concordância analítica**: módulo de concordância, indexado pelos números de Strong, em que é possível ver todas as traduções de uma determinada forma do grego, inclusive para cada flexão/conjugação.
+![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/export-module-analytical-concordance.png)
  
 * **Concordância sintética**: módulo de concordância, indexado pelos números de Strong, em que é possível ver todas as traduções de um determinado vocábulo do grego. Aqui não há abertura por declinação/conjugação.
- 
+![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/export-module-syntactical-concordance.png) 
