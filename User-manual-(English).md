@@ -34,17 +34,17 @@ There's only rudimentar support for _verse rules_. You will be presented a dialo
 
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/associating.png)
 
-A associação dos textos é feita usando-se o mouse/rato e teclado, selecionando-se as palavras equivalentes em ambos os textos (origem e destino).
+You associate equivalent words/expressions in both texts selecting them using the mouse. To select a word left-click it. To add a word to the selection, hold Ctrl key and left-click the new word. To remove a word from the selection, keep Ctrl pressed and left-click it.
 
-Para selecionar uma palavra clique sobre ela com o botão esquerdo do mouse/rato. Para selecionar várias palavras, selecione a primeira e mantenha a tecla Ctrl pressionada ao clicar nas demais. Para remover uma palavra da seleção, ainda com o Ctrl pressionado, clique nela novamente.
+Once you've selected the word(s) on the first text, hold Shift and select the equivalent word(s) on the other text. To select multiple words on the second text, hold Ctrl along with Shift using the same method described before. To undo associations use the same logic - hold Shift + Ctrl and click the words you want to unassociate.
 
-Uma vez selecionadas as palavras do primeiro texto, pressione a tecla Shift e selecione a(s) palavra(s) equivalente(s) no outro texto. Para selecionar várias palavras no segundo texto, utilize a mesma tecla de antes – Ctrl. Note que será necessário manter Shift e Ctrl pressionados simultaneamente. Para desfazer associações, ainda com Ctrl e Shift pressionados, clique nas palavras que deseja desassociar.
+If you're associating single words you can use an alternative method - left-click the first word and the right-click the equivalent word. Both will be associated.
 
-As palavras ainda sem associação são apresentadas em cor cinza. Depois de associadas, são mostradas em preto. Ao clicar numa palavra que tem associação, todas as demais palavras associadas são destacadas. Palavras adicionadas pelo tradutor (itálicos no theWord) são apresentadas entre colchetes.
+Unassociated words are displayed in gray font. Once associated they are displayed in black font. If you left-click a word that has been associated all the associated words are highlighted. Add words (italics in theWord) are shown in brackets.
 
-Use o botão ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Edit-Document-icon.png)_Salvar_ ou o atalho Ctrl+S para salvar as alterações. Antes de salvar, é possível reverter todas as associações do versículo atual com o botão ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/File-Open-icon.png)_Recarregar_ ou com o atalho F5. Para descartar todas as alterações feitas desde o último salvamento, feche o projeto sem salvá-lo. O botão ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Eraser-icon.png)_Limpar_ limpa todas as associações do versículo.
+Use the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Edit-Document-icon.png)_Save_ or the Ctrl+S shortcut to save your changes. You can rollback all unsaved changes to the current verse clicking the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/File-Open-icon.png)_Rollback_ or pressing the F5 key. To discard all changes mades since your last save you can close the project without saving it. Use the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Eraser-icon.png)_Clear_ to clear all associations of the current verse.
 
-No campo texto do canto inferior esquerdo da janela podem ser inseridos comentários para o versículo, que aparecerão como notas no theWord. O propósito do grupo de seleção do canto inferior direito é uma indicar o andamento da associação do versículo atual. Os valores atribuídos aqui refletirão na árvore de navegação, com uma cor diferente para cada situação (ver a seção navegação para mais detalhes sobre isto).
+You can add comments concerning the current verse using the text box on the bottom left of the window. These can be exported as theWord notes (<RF><Rf> tags). The status box on the right can be used to indicate the status of the verse association. The values selected here you'll be displayed on the navigation tree as different colors, one for each status.
 
 ## Configurando dicionários e fontes
 
