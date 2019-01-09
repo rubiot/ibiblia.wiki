@@ -16,7 +16,7 @@ The main window is composed of the following elements:
 
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/new-project.png)
 
-Choose **Project->New...**, or click the button ![] https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Document-Blank-icon2.png)_New_, or the keyboard shortcut Ctrl+N. The above windows will be displayed, in which you must several parameters.
+Choose **Project->New...**, or click the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Document-Blank-icon2.png)_New_, or the keyboard shortcut Ctrl+N. The above windows will be displayed, in which you must several parameters.
 
 Enter a name for you project in the box **Name**. Then you'll have to choose the biblical texts that will be used in the project. At least two texts are required - (1) a _source/original language text_ containing the strong and/or morphology tags and (2) a _destination language text_, which will be associated to the first text to borrow its strong/morphology tags. Is it possible to add two more optional texts to be used as reference. These can have strong and/or morphology markings as well.
 
