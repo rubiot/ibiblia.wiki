@@ -38,7 +38,7 @@ You associate equivalent words/expressions in both texts selecting them using th
 
 Once you've selected the word(s) on the first text, hold Shift and select the equivalent word(s) on the other text. To select multiple words on the second text, hold Ctrl along with Shift using the same method described before. To undo associations use the same logic - hold Shift + Ctrl and click the words you want to unassociate.
 
-If you're associating single words you can use an alternative method - left-click the first word and the right-click the equivalent word. Both will be associated.
+If you're associating single words you can use a faster alternative method - left-click the first word and the right-click the equivalent word. Both will be associated.
 
 Unassociated words are displayed in gray font. Once associated they are displayed in black font. If you left-click a word that has been associated all the associated words are highlighted. Add words (italics in theWord) are shown in brackets.
 
@@ -46,7 +46,7 @@ Use the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/E
 
 You can add comments concerning the current verse using the text box on the bottom left of the window. These can be exported as theWord notes (<RF><Rf> tags). The status box on the right can be used to indicate the status of the verse association. The values selected here you'll be displayed on the navigation tree as different colors, one for each status.
 
-## Configurando dicionários e fontes
+## Setting up dictionaries and fonts
 
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/properties.png)
 
