@@ -91,18 +91,18 @@ iBiblia keeps a record of all the associations you do and is able to suggest ass
 
 Use the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Document-Help-icon.png)_Auto-associate_ or the F3 shortcut to auto-associate a verse. Check the option **Options->Automatically auto-associate verses** to instruct iBiblia to do this automatically whenever you navigate to a new verse.
 
-## Exportando módulos para o theWord
+## Exporting theWord modules
 
-Uma vez que dois textos estejam associados, o iBiblia é capaz de gerar vários tipos de módulos do theWord, por meio do menu **Projeto->Exportar**:
+Your association work can be exported to several different theWord modules using the menu **Project->Export**.:
 
-* **Idioma destino com dados gramaticais**: módulo com o texto do idioma destino enriquecido com as informações de números de Strong e morfologia emprestadas do idioma origem. É possível configurar o theWord para ocultar estas informações, mostrando-as apenas quando as palavras são apontadas com o mouse/rato (ver manual do theWord).
+* **Tagged destination text**: bible module for the destination text plus all strong and morphology tags from the source text. .
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/export-module-strongs.png)
  
-* **Texto interlinear**: módulo do texto do idioma origem, acrescido da tradução de cada vocábulo. Todas as informações de Strong e morfologia são preservadas.
+* **Interlinear source text**: interlinear bible module with the source text as a base and destination text as glosses. All strong/morphology tags are kept.
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/export-module-interlinear.png)
  
-* **Concordância analítica**: módulo de concordância, indexado pelos números de Strong, em que é possível ver todas as traduções de uma determinada forma do grego, inclusive para cada flexão/conjugação.
+* **Analytical concordance**: concordance module, each entry being a strong number and all the translations given for each inflected form.
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/export-module-analytical-concordance.png)
  
-* **Concordância sintética**: módulo de concordância, indexado pelos números de Strong, em que é possível ver todas as traduções de um determinado vocábulo do grego. Aqui não há abertura por declinação/conjugação.
+* **Synthetic concordance**: same as the analytical concordance, but entries are not open by original word infletion.
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/export-module-syntactical-concordance.png) 
