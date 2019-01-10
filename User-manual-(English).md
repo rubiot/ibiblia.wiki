@@ -50,50 +50,46 @@ You can add comments concerning the current verse using the text box on the bott
 
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/properties.png)
 
-É recomendável configurar ao menos um dicionário de Strong e um de morfologia, para possibilitar a consulta do significado e morfologia das palavras do texto original.
+You can set up different Strong's and morphology dictionaries for each text to display definitions in a popup just like in theWord. You can do this in the window **Project->Settings**. iBiblia supports unencrypted theWord RTF dictionary modules.
 
-Para fazê-lo, vá ao menu **Projeto->Propriedades**. Aqui você poderá selecionar dicionários diferentes para cada texto. São aceitos dicionários não-criptografados do theWord.
-Para utilizar caminhos relativos, edite manualmente as caixas de texto e clique no botão “Atribuir”. Assim é possível utilizar o mesmo projeto em outros computadores sem a necessidade de reconfigurar os dicionários.
+If you edit the path fields directly you can set up relative paths to allow your project to work on different machines. Press "Set" button to save the relative path.
 
-No mesmo diálogo, também é possível escolher as fontes para cada texto.
+In this window you can also set up the fonts used for each text.
 
-Uma vez configurados os dicionários, será possível ver as definições usando o mouse/rato e o teclado. Por padrão, é preciso segurar a tecla Ctrl e apontar para a palavra com o mouse/rato. Este comportamento pode ser modificado pelo menu Opções, na opção, “Exibir definições com CTRL pressionado”. Para ocultar a janela de definição, afaste o ponteiro de sobre a palavra sem pressionar a tecla Ctrl, pois enquanto ela estiver pressionada a janela permanecerá visível.
+Once you've set up a dictionary for a text, you'll be able to hold Ctrl **and** hover you mouse pointer over a word to see its definition. Uncheck the option "Options->Show dictionary popup when CTRL is pressed" to show the popup without the need to hold Ctrl key. To hide the popup move the mouse pointer away from the word. If you move the mouse pointer holding the Ctrl key the popup will stay visible.
 
-Para modificar o tamanho do texto na janela de definição, ative-a com um clique e use a roda do mouse/rato com a tecla Ctrl pressionada. O nível de zoom selecionado e o tamanho da janela serão mantidos mesmo após o programa ser fechado.
+You can change the popup zoom level holding Ctrl and using the mouse wheel. iBiblia will remember the last selected zoom level.
 
-## Editando textos base
+iBiblia also is able to sync theWord dictionaries to the current clicked word Strong number.
 
-É possível modificar os textos que foram importados na criação do projeto durante a associação. As modificações não afetam os módulos originais do theWord utilizados na importação. Para editar o texto de um versículo, dê um clique duplo em uma área livre do versículo; o texto será apresentado no formato original do theWord. Para detalhes sobre o formato de módulos do theWord, consultar o manual de criação de módulos de Bíblia, disponível no sítio oficial. Uma vez concluída a edição pressione a tecla Esc. Será apresentado um diálogo pedindo confirmação da alteração.
-Modificar o texto base do versículo usando este método fará com que toda associação do versículo editado seja perdida.
+## Editing a verse text
+
+It is possible to edit a verse text at any time. This won't affect the original theWord modules, only iBiblia project. To enter edit mode double-click any empty area of the verse textbox. You'll see the verse in the original theWord bible module format. Refer to theWord docs if you need details about this format. To exit edit mode press Esc and choose if you want to keep or discard your changes. **Remember**: Edit an associated verse will likely loose some associations.
 
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/verse-editing.png)
 
-Outra opção é editar somente uma palavra. A vantagem deste método é que as associações já feitas ao versículo não serão perdidas. Para fazê-lo, dê um duplo-clique na palavra, edite-a e pressione Enter para manter as alterações, e Esc para descartá-las.
-
-![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/word-editing.png)
-
-Em ambos os métodos, é possível quebrar uma palavra em partes distintas, possibilitando a associação de somente parte dela, ou associar cada parte a uma palavra distinta do outro idioma. Insira uma barra vertical (caractere “|”) no ponto em que deseja que a palavra seja quebrada.
+It is possible to split a word into any number of parts to allow partial word associations. Use pipe character ("|") to mark the split points.
 
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/partial-word-association.png)
 
-## Navegação
+## Navigation
 
-O principal método de navegação é a árvore de navegação, onde todos os livros, capítulos e versículos estão prontamente acessíveis pelo mouse/rato.
+The most obvious way to navigate to a specific verse is to use the navigation tree using the mouse. The navigation tree also gives you an overview of the association progress using a color code based on the Status you've set to each verse. The colors you'll see are:
 
-A árvore de navegação também oferece uma visão geral do andamento do trabalho, utilizando cores diferentes para sinalizar os vários estágios de associação. Estas informações são extraídas dos valores atribuídos ao campo Situação de cada versículo, portanto há grande vantagem em manter este campo sempre atualizado. As cores utilizadas nos nós da árvore são:
+* **Gray**: No associations done yey;
+* **Yellow**: Association in progress;
+* **Red**: Review association;
+* **Green**: Association done.
 
-* **Cinza**: Sem associação;
-* **Amarelo**: Associação em andamento;
-* **Vermelho**: Rever associação;
-* **Verde**: Associado.
+The toolbar buttons ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Actions-arrow-left-icon.png)![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Actions-arrow-right-icon.png)_Previous/Next_ or the shorcuts PgUp and PgDn also can be use to navigate.
 
-Para navegar de versículo em versículo, pode-se utilizar os botões ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Actions-arrow-left-icon.png)![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Actions-arrow-right-icon.png)_Anterior/Próximo_ da barra de ferramentas ou os atalhos PgUp e PgDn.
+And lastly, you can synchronize iBiblia to theWord and vice-versa: keep iBiblia sync'd to the current theWord verse or keep theWord sync'd to the current iBiblia verse. There are two options to do so in **Options** menu.
 
-## Sugeridor de associações
+## Association memory
 
-O iBiblia pode sugerir associações para as palavras de um versículo com base nas associações feitas anteriormente. Isso acelera o processo de associação, mas o processo não é 100% confiável. É enfaticamente recomendável validar todas as associações sugeridas, principalmente no caso de artigos e pronomes.
+iBiblia keeps a record of all the associations you do and is able to suggest associations based on this data. This accelerates the association process but all suggestions should be checked for accuracy.
 
-Para fazer a associação automática de um versículo, use o botão ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Document-Help-icon.png)_Sugerir_ ou o atalho F3. Marque a opção **“Sugerir associações automaticamente”** do menu Opções para que o iBiblia sugira a associação automaticamente a cada novo versículo.
+Use the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Document-Help-icon.png)_Auto-associate_ or the F3 shortcut to auto-associate a verse. Check the option **Options->Automatically auto-associate verses** to instruct iBiblia to do this automatically whenever you navigate to a new verse.
 
 ## Exportando módulos para o theWord
 
