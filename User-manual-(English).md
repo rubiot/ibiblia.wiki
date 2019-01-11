@@ -106,3 +106,5 @@ Your association work can be exported to several different theWord modules using
  
 * **Synthetic concordance**: same as the analytical concordance, but entries are not open by original word inflection.
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/export-module-syntactical-concordance.png) 
+
+**Important**: Before exporting a new version of an existing module, make sure theWord is closed. Exporting won't work if the destination file is in use.
