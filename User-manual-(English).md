@@ -50,7 +50,7 @@ You can add comments to the current verse using the textbox on the bottom left o
 
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/properties.png)
 
-You can set up different Strong's and morphology dictionaries for each text to display definitions in a popup just like in theWord. You can do this in the dialog **Project->Settings**. iBiblia supports unencrypted theWord RTF dictionary modules.
+You can set up different Strong's and morphology dictionaries for each text to display definitions in a popup just like in theWord. You can do this in the dialog **Project->Settings**. iBiblia supports only **unencrypted** **uncompressed** **RTF** theWord dictionary modules.
 
 You can directly edit the path fields to set up relative paths so your project can work on different machines. Press "Set" button to save the relative path.
 
