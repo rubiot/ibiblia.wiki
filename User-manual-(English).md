@@ -2,19 +2,19 @@
 
 ## Main window
 
-![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/main_window.png)
+![](https://github.com/rubiot/ibiblia/blob/i11n/imagens/screenshots-en/main-window.png)
 
-The main window can be divided in the following elements:
+The main window is comprised of the following parts:
 
 1. **Toolbar**: buttons to navigate and edit a project;
 1. **Navigation tree**: used to navigate through books, chapters and verses;
 1. **Texts**: this is where the two texts that are going to be associated are shown, along with two optional reference-only texts;
-1. **Comments**: allow you to enter verse specific comments that can be exported as translator notes (<RF><Rf> tags);
+1. **Comments edit box**: allow you to enter verse specific comments that later can be exported as translator notes (<RF><Rf> tags);
 1. **Status**: used to indicate/control the verse association progress.
 
 ## Creating a new association project
 
-![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/new-project.png)
+![](https://github.com/rubiot/ibiblia/blob/i11n/imagens/screenshots-en/new-project.png)
 
 Choose **Project->New...**, or click the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Document-Blank-icon2.png)_New_, or use the keyboard shortcut Ctrl+N. The above window will be displayed, in which you must enter several parameters.
 
