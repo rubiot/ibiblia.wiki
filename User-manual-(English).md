@@ -48,7 +48,7 @@ You can add comments to the current verse using the textbox on the bottom left o
 
 ## Setting up dictionaries and fonts
 
-![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/properties.png)
+![](https://github.com/rubiot/ibiblia/blob/i11n/imagens/screenshots-en/properties.png)
 
 You can set up different Strong's and morphology dictionaries for each text to display definitions in a popup just like in theWord. You can do this in the dialog **Project->Settings**. iBiblia supports only **unencrypted** **uncompressed** **RTF** theWord dictionary modules.
 
