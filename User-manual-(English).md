@@ -1,16 +1,16 @@
 # iBiblia – User manual
 
-iBiblia tries to simplify the work of adding Strong's and morphology tags to a [theWord](http://theword.net/) bible module. Its goal is to spare you from having to type unmeaningful mnemonic and/or number tags by hand and allow you to focus on the high-level concepts. All you have to do is tell iBiblia which words from one text translate which words from another. With this information iBiblia will be able to generate a theWord bible module with all Strong's and morphology tags from the original language text.
+iBiblia helps you simplify the work of adding Strong's and morphology tags to a [theWord](http://theword.net/) bible module. Its goal is to save you a great amount of time from having to manually type the special characters and/or number tags; thus, letting you focus on your more important tasks. The concept is simple. All you have to do is tell iBiblia which words from one bible text (the source) translate to which words on the other (the destination). With this information iBiblia will be able to generate a bible module with all the Strong's and morphology tags coming from the original source module.
 
 To do this you will need at least two bible modules:
-* One having Strong's and/or morphology tags - hereby called **source text**.
-* And one translation of the **source text** with no Strong's or morphology tags - hereby called **destination text**.
+* **The source text** - any Bible module that has Strong's and/or morphology tags.
+* **The destination text** - a Bible module which is a translation of the **source text** with no Strong's or morphology tags.
 
-In order to the association be meaningful, it's important that the **destination text** be a direct translation of the **source text** or that both be translated from the same source.
+In order for the association to be meaningful, the **destination text** should be a direct translation of the **source text** or that both be translated from the same source.
 
-iBiblia allows you to load two more texts to be used as reference during the association work. But you can choose to use all the power of theWord to be your reference. iBiblia can work in sync with theWord, so you can have it side by side with iBiblia and iBiblia will see to it that the current verse is always shown.
+iBiblia allows you to load two more Bible modules to be used as reference during the association work. Moreover, you can choose to have all the resources of theWord as your reference. iBiblia can work in sync with theWord, so you can use it side by side with iBiblia and iBiblia will see to it that the current verse is always shown.
 
-iBiblia lets you use Strong's and morphology dictionaries to help you check definitions during your work. But, again, it's possible use theWord's own dictionaries, because iBiblia also synchronizes the current Strong number with theWord.
+iBiblia also lets you use the Strong's and morphology dictionaries linked to the source and reference texts to help you check definitions during your work with or without theWord.
 
 ## Main window
 
