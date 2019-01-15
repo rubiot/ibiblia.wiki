@@ -21,7 +21,7 @@ The main window is comprised of the following parts:
 1. **Toolbar**: buttons to navigate and edit a project;
 1. **Navigation tree**: used to navigate through books, chapters and verses;
 1. **Texts**: this is where the two texts that are going to be associated are shown, along with two optional reference-only texts;
-1. **Comments edit box**: allow you to enter verse specific comments that later can be exported as translator notes (<RF><Rf> tags);
+1. **Comments edit box**: allows you to enter verse specific comments that later can be exported as translator notes (<RF><Rf> tags);
 1. **Status**: used to indicate/control the verse association progress.
 
 ## Creating a new association project
