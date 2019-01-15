@@ -1,5 +1,17 @@
 # iBiblia – User manual
 
+iBiblia tries to simplify the work of adding Strong's and morphology tags to a [theWord](http://theword.net/) bible module. Its goal is to spare you from having to type unmeaningful mnemonic and/or number tags by hand and allow you to focus on the high-level concepts. All you have to do is tell iBiblia which words from one text translate which words from another. With this information iBiblia will be able to generate a theWord bible module with all Strong's and morphology tags from the original language text.
+
+To do this you will need at least two bible modules:
+* One having Strong's and/or morphology tags - hereby called **source text**.
+* And one translation of the **source text** with no Strong's or morphology tags - hereby called **destination text**.
+
+In order to the association be meaningful, it's important that the **destination text** be a direct translation of the **source text** or that both be translated from the same source.
+
+iBiblia allows you to load two more texts to be used as reference during the association work. But you can choose to use all the power of theWord to be your reference. iBiblia can work in sync with theWord, so you can have it side by side with iBiblia and iBiblia will see to it that the current verse is always shown.
+
+iBiblia lets you use Strong's and morphology dictionaries to help you check definitions during your work. But, again, it's possible use theWord's own dictionaries, because iBiblia also synchronizes the current Strong number with theWord.
+
 ## Main window
 
 ![](https://github.com/rubiot/ibiblia/blob/i11n/imagens/screenshots-en/main-window.png)
