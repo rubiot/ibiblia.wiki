@@ -8,7 +8,7 @@ To do this you will need at least two bible modules:
 
 In order for the association to be meaningful, the **destination text** should be a direct translation of the **source text** or that both be translated from the same source.
 
-iBiblia allows you to load two more Bible modules to be used as reference during the association work. Moreover, you can choose to have all the resources of theWord as your reference. iBiblia can work in sync with theWord, so you can use it side by side with iBiblia and iBiblia will see to it that the current verse is always shown.
+iBiblia allows you to load two more Bible modules to be used as references during the association work. Moreover, you can choose to have all the resources of theWord as your reference. iBiblia can work in sync with theWord, so you can use it side by side with iBiblia and iBiblia will see to it that the current verse is always shown.
 
 iBiblia also lets you use the Strong's and morphology dictionaries linked to the source and reference texts to help you check definitions during your work with or without theWord.
 
