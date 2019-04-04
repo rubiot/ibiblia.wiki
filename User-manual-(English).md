@@ -101,7 +101,7 @@ And lastly, you can synchronize iBiblia to theWord and vice-versa: keep iBiblia 
 
 iBiblia keeps a record of all the associations you do and is able to suggest associations based on this data. This speeds up the association process but all suggestions should be checked for accuracy.
 
-Use the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Document-Help-icon.png)_Auto-associate_ or F3 shortcut to auto-associate a verse. Check the option **Options->Automatically auto-associate verses** to instruct iBiblia to do this automatically whenever you navigate to a new verse.
+Use the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Document-Help-icon.png)_Auto-associate_ or F3 shortcut to auto-associate a verse. Check the option **Options->Automatically auto-associate verses** to instruct iBiblia to do this automatically whenever you navigate to a new verse. Be aware, however, that users are required to manually associate at least one word to save all recently associated words on the current verse, regardless if that word shows as associated or not.
 
 ## Exporting theWord modules
 
