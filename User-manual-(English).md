@@ -30,7 +30,7 @@ The main window is comprised of the following parts:
 
 Choose **Project->New...**, or click the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Document-Blank-icon2.png)_New_, or use the keyboard shortcut Ctrl+N. The above window will be displayed, in which you must enter several parameters.
 
-First choose a name for your project in the box **Name**. Then you'll have to choose the biblical texts that will be used in the project. At least two texts are required - (1) a _source/original language text_ containing the strong and/or morphology tags and (2) a _destination language text_, which will be associated to the first text so that we can borrow its strong/morphology tags. Is it possible to add two more optional texts to be used as reference during the association work. These can have strong and/or morphology markings as well.
+First choose a name for your project in the box **Name**. Then you'll have to choose the biblical texts that will be used in the project. At least two texts are required - (1) a _source/original language text_ containing the strong and/or morphology tags and (2) a _destination language text_, which will be associated to the first text for purposes of copying the strong/morphology tags and making interlinear modules. Is it possible to add two more optional texts to be used as reference during the association work. These can have strong and/or morphology codes as well.
 
 For now, iBiblia projects can only handle either the Old Testament (Genesis to Malachi) or the New Testament (Matthew to Revelation) books of the Bible per (*.bib) file. Only the selected set of books (OT or NT) will be imported even if the module (*.ont) contains the whole Bible.
 
