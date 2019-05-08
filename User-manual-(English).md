@@ -30,15 +30,15 @@ The main window is comprised of the following parts:
 
 Choose **Project->New...**, or click the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Document-Blank-icon2.png)_New_, or use the keyboard shortcut Ctrl+N. The above window will be displayed, in which you must enter several parameters.
 
-First choose a name for your project in the box **Name**. Then you'll have to choose the biblical texts that will be used in the project. At least two texts are required - (1) a _source/original language text_ containing the strong and/or morphology tags and (2) a _destination language text_, which will be associated to the first text for purposes of copying the strong/morphology tags and making interlinear modules. Is it possible to add two more optional texts to be used as reference during the association work. These can have strong and/or morphology codes as well.
+First, choose a name for the project in the box **Name**. Then, select the biblical texts to be used. At least two texts are required - (1) a _source/original language text_ containing the strong and/or morphology codes and (2) a _destination language text_, which will be associated to the first text for purposes of copying those codes and making interlinear modules. There is also an option to select one or two more Bible modules to be used as reference during the association work which can also have strong and/or morphology codes.
 
 For now, iBiblia projects can only handle either the Old Testament (Genesis to Malachi) or the New Testament (Matthew to Revelation) books of the Bible per (*.bib) file. Only the selected set of books (OT or NT) will be imported even if the module (*.ont) contains the whole Bible.
 
-Once you've chosen all the desired texts, click the OK button to import them and create the project. Choose a folder and a filename when prompted. In a matter of seconds, your new project will be loaded on the main window.
+Once you've selected all the desired texts, click the OK button to import them and create the project. Choose a folder and a filename when prompted. In a matter of seconds, your new project will be loaded on the main window.
 
 ## Supported module formats
 
-Only **UTF-8** unencrypted theWord (www.theword.net) bible modules are accepted. iBiblia offers limited support to theWord formatting tags, but it can safely ignore the ones it doesn't know.
+Only **UTF-8** unlocked theWord (www.theword.net) bible modules (*.ont, *.nt, *.ot) are allowed by the program. iBiblia offers limited support to theWord formatting tags, but it can safely ignore the ones it doesn't know.
 
 There's only rudimentary support for _verse rules_. You will be presented with a dialog in which you can choose which rules to apply and which ones to ignore. These are executed once at project creation time. If you have trouble applying the correct verse rules, you can manually apply them beforehand using a text editor that supports regexes (SublimeText, UltraEdit, Notepad++, JEdit, etc.).
 
@@ -48,11 +48,11 @@ There's only rudimentary support for _verse rules_. You will be presented with a
 
 You associate equivalent words/expressions in both texts selecting them using the mouse. To select a word left-click it. To add a word to selection, hold Ctrl key and left-click a new word. To remove a word from selection, keep Ctrl pressed and left-click it.
 
-Once you've selected the word(s) on the first text, hold Shift and select the equivalent word(s) on the other text. To select multiple words on the second text, hold Ctrl along with Shift using the same method described before. To undo associations use the same logic - hold Shift + Ctrl and click the words you want to unassociate.
+Once you've selected the word(s) in the source text, hold Shift and click the other word(s) in the destination text. To select multiple words on the second text, hold Ctrl along with Shift using the same method described before. To undo associations use the same logic - hold Shift + Ctrl and click the words you want to disassociate or just right click the associated word twice in the destination text.
 
-If you're associating single words only you can use a faster alternative method - left-click the first word and then right-click the equivalent word on the destination text. Both will be associated and the next unassociated word will be selected automatically, so to associate this next word just click its equivalent.
+If you're associating single words only you can use a faster alternative method - left-click a word in the source text  to select, then right-click the other word in the destination text. These words will be associated and the next word  to associate in the source text will be selected automatically for you. 
 
-Unassociated words are displayed in gray font. Once associated they are displayed in black font. If you left-click a word that has been associated all the associated words are highlighted. Added words (italics in theWord) are displayed in brackets.
+Words not yet associated are displayed in gray font. Once associated they are displayed in black font. If you left-click a word that has been associated all the associated words are highlighted. Added words (italics in theWord) are displayed in brackets.
 
 Use the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Edit-Document-icon.png)_Save_ or Ctrl+S shortcut to save your changes. You can rollback all unsaved changes made to the current verse clicking the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/File-Open-icon.png)_Rollback_ or pressing F5 key. To discard all changes made since your last save you can close the project without saving it. Use the button ![](https://github.com/rubiot/ibiblia/blob/master/imagens/32x32/Eraser-icon.png)_Clear_ to clear all associations of the current verse.
 
