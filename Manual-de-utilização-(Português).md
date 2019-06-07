@@ -26,9 +26,9 @@ Uma vez selecionados os textos desejados, confirme a criação do projeto de ass
 
 ## Formatos de módulo suportados
 
-Os textos utilizados na importação devem estar no formato utilizado pelo theWord (www.theword.net). São aceitos arquivos “*.nt” e “*.ont” **com codificação UTF-8**. Módulos criptografados não são suportados (ntx, ontx, otx). O iBiblia oferece suporte limitado a módulos até a versão 4.0.0 do theWord. Como ele ignora tags desconhecidas, é possível que versões posteriores sejam igualmente suportadas.
+Os textos utilizados na importação devem estar no formato utilizado pelo [theWord](www.theword.net). São aceitos arquivos “*.nt”, ".ot" e “*.ont” **com codificação UTF-8**. Módulos criptografados **não são suportados** (ntx, ontx, otx). O iBiblia oferece suporte limitado a módulos até a versão 4.0.0 do theWord. Como ele ignora tags desconhecidas, é possível que versões posteriores sejam igualmente suportadas.
 
-Ainda não há suporte para _verse rules_, portanto, regras de formatação que o theWord aplica na carga do módulo não serão aplicadas aqui, o que pode gerar resultados inesperados. Nestes casos será preciso aplicar manualmente as regras usando um editor de texto que suporta expressões regulares (JEdit, UltraEdit, etc.) antes de importar o módulo.
+Há suporte limitado a _verse rules_, sendo possível escolher quais regras deverão ser aplicadas no momento da importação do módulo. Em alguns casos pode ser necessário aplicar manualmente as regras de formatação antes da importação. Nestes casos, use um editor de texto que suporta expressões regulares (JEdit, UltraEdit, etc.).
 
 ## Associando textos
 
