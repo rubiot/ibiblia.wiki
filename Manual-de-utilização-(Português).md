@@ -1,5 +1,11 @@
 # iBiblia – Manual de utilização
 
+O iBiblia é uma ferramenta criada para simplificar o processo de adição de _tags_ de Strong e de morfologia a módulos de Bíblia do [theWord](www.theword.net).
+
+A adição de Strongs e/ou morfologia a uma tradução funciona da seguinte forma: toma-se dois módulos Bíblia no formato do [theWord](www.theword.net) - (1) um texto já contendo as marcações de Strong e/ou morfologia (provavelmente o original grego ou hebraico), que será o seu **texto origem** e (2) o texto traduzido do primeiro que ainda não tem marcações de Strong e/ou morfologia, que será o seu **texto destino**. Uma vez definidos os dois textos - o origem e o destino - inicia-se o processo de *associação*, onde será preciso indicar que palavra(s) do original corresponde(m) a que palavra(s) da tradução. O iBiblia "aprende" com o seu trabalho e será capaz de sugerir associações com base nas associações que você fez anteriormente. Uma vez feito este trabalho de associação o iBiblia será capaz de "pegar emprestado" as _tags_ do texto origem e incluí-las no texto destino. Também é possível gerar interlineares e concordâncias.
+
+Outro uso legítimo da ferramenta é para a criação de novas traduções. A ideia é semelhante ao processo de adição de Strongs/morfologia: carregar o texto base da tradução no **texto origem** e produzir a tradução no **texto destino**, associando-a em seguida. O iBiblia é capaz de sugerir traduções com base nas traduções que você já fez, ajudando-o a produzir uma tradução mais consistente, em que os mesmos termos do original são traduzidos, na medida do possível, pelos mesmos termos no idioma destino.
+
 ## A janela principal
 
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/main_window.png)
@@ -11,7 +17,7 @@ A janela principal é composta dos seguintes elementos:
 1. **Textos**: são os dois textos a serem associados mais dois textos opcionais, usados para referência;
 1. **Comentários**: espaço para inserção de comentários sobre o versículo atual;
 1. **Situação**: sinaliza o andamento da associação do versículo atual.
-1. **Visualização do capítulo**: painel que mostra o texto do capítulo atual para o texto destino. Aqui é possível ver o versículo atual dentro do contexto. Isso é muito útil para projetos de tradução.
+1. **Visualização do capítulo**: painel que mostra o capítulo atual do texto destino. Aqui é possível ver o versículo atual dentro do contexto. Isso é muito útil para projetos de tradução.
 
 ## Criando um novo projeto de associação
 
@@ -69,11 +75,7 @@ Modificar o texto base do versículo usando este método fará com que toda asso
 
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/verse-editing.png)
 
-Outra opção é editar somente uma palavra. A vantagem deste método é que as associações já feitas ao versículo não serão perdidas. Para fazê-lo, dê um duplo-clique na palavra, edite-a e pressione Enter para manter as alterações, e Esc para descartá-las.
-
-![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/word-editing.png)
-
-Em ambos os métodos, é possível quebrar uma palavra em partes distintas, possibilitando a associação de somente parte dela, ou associar cada parte a uma palavra distinta do outro idioma. Insira uma barra vertical (caractere “|”) no ponto em que deseja que a palavra seja quebrada.
+É possível quebrar uma palavra em partes distintas, possibilitando a associação de somente parte dela, ou associar cada parte a uma palavra diferente do outro idioma. Para fazê-lo insira uma barra vertical (caractere “|”) no ponto em que deseja que a palavra seja quebrada.
 
 ![](https://github.com/rubiot/ibiblia/blob/master/imagens/screenshots/partial-word-association.png)
 
