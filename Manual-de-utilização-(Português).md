@@ -17,7 +17,7 @@ A janela principal é composta dos seguintes elementos:
 1. **Textos**: são os dois textos a serem associados mais dois textos opcionais, usados para referência;
 1. **Comentários**: espaço para inserção de comentários sobre o versículo atual;
 1. **Situação**: sinaliza o andamento da associação do versículo atual.
-1. **Visualização do capítulo**: painel que mostra o capítulo atual do texto destino. Aqui é possível ver o versículo atual dentro do contexto. Isso é muito útil para projetos de tradução.
+1. **Visualização do capítulo**: painel que mostra o capítulo atual no texto da aba selecionada (a última aba mostra o texto interlinear gerado pelo iBiblia a partir das associações). Aqui é possível ver o versículo atual dentro do contexto. Isso é muito útil para projetos de tradução. Os números de versículo são links que podem ser usados para navegar no capítulo, assim como os números de capítulo do cabeçalho e os links do rodapé.
 
 ## Criando um novo projeto de associação
 
