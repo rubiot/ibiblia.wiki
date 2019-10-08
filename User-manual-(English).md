@@ -23,7 +23,7 @@ The main window is comprised of the following parts:
 1. **Texts**: this is where the two texts that are going to be associated are shown, along with two optional reference-only texts. From top to bottom these are: source text, destination text, reference text 1, reference text 2. They can be resized using the splitters;
 1. **Comments edit box**: allows you to enter verse specific comments that later can be exported as translator notes (<RF><Rf> tags). It can be resized and even hidden completely using the splitter between it and the text to the top;
 1. **Status**: used to indicate/control the verse association progress;
-1. **Chapter view**: the current chapter is displayed here (using the destination text) so that the current verse can be viewed in context. This is very useful when working on a new translation. Verse numbers are links and can be used to navigate the chapter verses. Notes numbers also are links that lead to their text and back. This view can be resized and even hidden completely using the splitter between it and the texts to the left.
+1. **Chapter view**: here you can view the whole current chapter, so that the current verse can be viewed in context. This is very useful when working on a new translation. Verse numbers are links and can be used to navigate the chapter verses. Click the note numbers to open a popup view. This view can be resized and even hidden completely using the splitter between it and the texts to the left.
 
 ## Creating a new association project
 
